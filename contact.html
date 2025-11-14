@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact Us</title>
+</head>
+
+<body>
+    <header>
+        <h1>Contact Us</h1>
+        <p>If you have questions or feedback, please fill out the form below and we'll get back to you.</p>
+    </header>
+
+    <main>
+        <form id="contactForm" action="#" method="post" aria-labelledby="contactHeading">
+
+
+            <!-- Full name -->
+            <div>
+                <label for="fullName">Full name</label><br />
+                <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+            </div>
+            <br />
+
+            <!-- Email -->
+            <div>
+                <label for="email">Email address</label><br />
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <br />
+
+            <!-- Phone -->
+            <div>
+                <label for="phone">Phone</label><br />
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+            </div>
+            <br />
+
+            <!-- Subject -->
+            <div>
+                <label for="subject">Subject</label><br />
+                <select id="subject" name="subject" required>
+                    <option value="" disabled selected>Choose a subject</option>
+                    <option value="general">General question</option>
+                    <option value="support">Support / help</option>
+                    <option value="feedback">Feedback</option>
+                </select>
+            </div>
+            <br />
+
+
+            <!-- Message -->
+            <div>
+                <label for="message">Message</label><br />
+                <textarea id="message" name="message" rows="6" cols="40" placeholder="Tell us what's on your mind..."
+                    required></textarea>
+            </div>
+            <br />
+
+            <!-- File (optional) -->
+            <div>
+                <label for="attachment">Attachment (optional)</label><br />
+                <input type="file" id="attachment" name="attachment" accept=".pdf,.png,.jpg,.jpeg,.txt" />
+            </div>
+            <br />
+
+            <!-- Actions -->
+            <div>
+                <button type="submit">Send message</button>
+            </div>
+        </form>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2025.All rights reserved</p>
+    </footer>
+</body>
+
+</html>
